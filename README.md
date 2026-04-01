@@ -224,7 +224,7 @@ The `scripts/` directory contains analysis and benchmarking tools:
 
 If you use G4-LoopModeler in your research, please cite:
 
-> Aravindhan, S.; Harikrishna, S. G4-LoopModeler: A Fragment Assembly and Cyclic Coordinate Descent Loop Closure Algorithm for Conformational Sampling of G-Quadruplex Loop Regions. *J. Chem. Inf. Model.* **2025**. *(submitted)*
+> Aravindhan, S.; Harikrishna, S. G4-LoopModeler: A Fragment Assembly and Cyclic Coordinate Descent Loop Closure Algorithm for Conformational Sampling of G-Quadruplex Loop Regions.* **2026**. *(submitted)*
 
 ---
 
