@@ -1,0 +1,7 @@
+numpy>=1.20.0
+
+# Optional dependencies (uncomment if needed):
+# openmm>=7.7.0       # For energy minimization
+# pdbfixer             # For fixing missing atoms/terminals (requires openmm)
+# scipy>=1.7.0         # For advanced analysis
+# matplotlib>=3.4.0    # For figure generation
